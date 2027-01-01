@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#3D5A80"
+backgroundColor = "#F7F4EE"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#2B2B2B"
+linkColor = "#3D5A80"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:wght@600&display=swap"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
